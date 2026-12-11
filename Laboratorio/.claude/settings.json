@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "defaultMode": "manual",
-    "disableBypassPermissionsMode": "disable"
-  },
-  "sandbox": {
-    "enabled": true
-  }
-}
