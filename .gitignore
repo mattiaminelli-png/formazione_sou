@@ -13,3 +13,7 @@ studio/AdminLinux/lab/palestra/.processi-*
 .obsidian/
 
 Laboratorio/
+
+#Vagrant
+.vagrant
+
